@@ -68,3 +68,9 @@ svg .coin.st-g .lbl { fill: #646b78; }
 svg .coin.onL .ring, svg .coin.onR .ring { stroke-width: 4; stroke: #1f2430; }
 svg .coin .mark { font: 600 10.5px var(--sans); text-anchor: middle; dominant-baseline: central; fill: #4a505c; pointer-events: none; }
 .legend { font-size: 13.5px; color: var(--muted); margin: 0 0 8px; max-width: 680px; }
+
+/* Windows contrast themes drop backgrounds and shadows: mark the chosen button, keep drawings made of backgrounds. */
+@media (forced-colors: active) {
+  button[aria-current="true"], button[aria-pressed="true"] { outline: 3px solid Highlight; outline-offset: -3px; }
+  
+}
